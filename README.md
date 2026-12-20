@@ -51,6 +51,7 @@ Modern software development practices _assume_ support for reviewing changes, tr
 - [Autoapply](https://github.com/autoapply/autoapply) - Automatically apply changes from a Git repository to a Kubernetes cluster
 - [Carvel](https://carvel.dev) — Tool suite for building, packaging, and managing software on Kubernetes in a GitOps way
 - [CloudBees Rollout](https://rollout.io/) - Feature Flag as-a-Service that leverages GitOps & Config-as-Code (commercial product from CloudBees)
+- [Diffplane](https://github.com/diffplane/diffplane) - Self-hosted change approval for GitOps and IaC: Argo CD syncs run only as part of a change approved under OPA policy by two people other than the author, with Flux, OpenTofu and Ansible changes through the same gate and a signed audit trail
 - [Flux](https://github.com/fluxcd/flux2) - Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit
 - [Helm Operator](https://github.com/fluxcd/helm-operator) - Automates Helm Chart releases in a GitOps manner
 - [Flagger](https://github.com/weaveworks/flagger) - Progressive delivery Kubernetes operator (Canary, A/B testing and Blue/Green deployments automation)
