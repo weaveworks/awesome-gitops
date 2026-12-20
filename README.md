@@ -86,6 +86,7 @@ Modern software development practices _assume_ support for reviewing changes, tr
 
 ## Tutorials
 
+- [Flux notification reconciliation lab](https://github.com/AIGovDev/aigov-core/tree/98c3cc9e2f4acbb74a8d4690acfaa1de3408bf73/examples/integrations/expansion/flux/live) - Compare a delivered Flux notification with the source and applied revisions read independently from Kubernetes in a disposable Kind cluster
 - [Managing Helm releases the GitOps way](https://github.com/fluxcd/flux2-kustomize-helm-example) - Flux and Helm Operator tutorial
 - [Automating Istio canary deployments with GitOps](https://github.com/stefanprodan/gitops-istio) - Progressive Delivery tutorial with Flagger, Flux, Helm Operator and Istio
 - [Managing a multi-tenant cluster with GitOps](https://github.com/fluxcd/flux2-multi-tenancy) - Flux and Kustomize tutorial
