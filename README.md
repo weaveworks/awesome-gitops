@@ -54,7 +54,7 @@ Modern software development practices _assume_ support for reviewing changes, tr
 - [Flux](https://github.com/fluxcd/flux2) - Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit
 - [Helm Operator](https://github.com/fluxcd/helm-operator) - Automates Helm Chart releases in a GitOps manner
 - [Flagger](https://github.com/weaveworks/flagger) - Progressive delivery Kubernetes operator (Canary, A/B testing and Blue/Green deployments automation)
-- [godoo-stateman](https://github.com/godoo-dev/godoo-stateman) - Declarative GitOps state reconciliation (plan, apply, and drift detection) for Odoo over JSON-RPC
+- [godoo-stateman](https://github.com/godoo-dev/godoo-stateman) - Stateless Terraform-style declarative GitOps plan, apply, and drift reconciliation for Odoo 18 & 19 over JSON-RPC (no state files, no custom addons)
 - [Ignite](https://github.com/weaveworks/ignite) - A Virtual Machine manager with a container UX and built-in GitOps
 - [Faros](https://github.com/pusher/faros) - CRD based GitOps controller
 - [Jenkins X](https://jenkins-x.io/) - a CI/CD platform for Kubernetes that provides pipeline automation, built-in GitOps and preview environments
